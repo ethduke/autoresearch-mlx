@@ -10,3 +10,4 @@ beef951	1.680679	20.7	keep	halve total batch size to 2^15
 ee20990	1.701679	20.7	discard	increase matrix lr to 0.05
 90e2b2a	1.652124	20.7	keep	lower weight decay to 0.1 at 2^15 batch
 a294d00	1.669051	20.7	discard	lower weight decay to 0.05 at 2^15 batch
+09c888e	1.637590	20.7	keep	final lr frac 0.1 at wd 0.1
